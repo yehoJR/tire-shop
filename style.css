@@ -704,7 +704,7 @@ body {
 
 /* LLANTAS DISPONIBLES - MENU PRINCIPAL */
 
-.menu a.menu1 {
+ a.menu1 {
  display: inline-block;
  background: var(--red);
  color: white;
@@ -713,9 +713,10 @@ body {
  font-weight: bold;
  border: 1px solid var(--red);
  transition: 0.25s;
+ text-decoration: none;
 }
 
-.menu a.menu1:hover {
+ a.menu1:hover {
  background: white;
  color: var(--red);
  transform: translateY(-2px);
